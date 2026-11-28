@@ -10,20 +10,20 @@
 
   /* ---------- Services data ---------- */
   var services = [
-    ["📜", "Thesis Writing Assistance", "Structured, well-argued thesis support from framing to final draft, aligned to your guidelines."],
-    ["🎓", "Dissertation Assistance", "End-to-end dissertation guidance across chapters, methodology, and coherent argumentation."],
-    ["📝", "Research Paper Writing", "Clear, publication-ready research papers built on solid sources and sound structure."],
-    ["📚", "Journal Publication Support", "Manuscript preparation, formatting, and submission guidance for target journals."],
-    ["🧾", "Synopsis Writing", "Concise, compelling synopses that frame your study and win committee approval."],
-    ["🔍", "Literature Review Writing", "Comprehensive, critical literature reviews that map the field and locate your gap."],
-    ["📋", "Proposal Writing", "Persuasive research proposals with clear objectives, rationale, and methodology."],
-    ["📊", "SPSS Data Analysis", "Accurate SPSS analysis with clean output and interpretation you can defend."],
-    ["📈", "Statistical Analysis", "Robust statistical testing and modelling explained in plain, defensible language."],
-    ["🛡️", "Plagiarism Checking & Removal", "Originality checks and careful rewriting so your work reads cleanly and ethically."],
-    ["✍️", "Assignment Assistance", "Well-researched, properly referenced assignments delivered on time."],
-    ["🔬", "Case Study Assistance", "Analytical case studies with structured frameworks and actionable insight."],
-    ["🖥️", "PPT & Presentation Preparation", "Polished, defense-ready presentations that communicate your work with impact."],
-    ["📖", "Academic Editing & Proofreading", "Meticulous editing for clarity, grammar, flow, and consistent academic style."]
+    ["📜", "Thesis Writing Assistance", "Thesis support from framing the study to the final draft, following your university's guidelines."],
+    ["🎓", "Dissertation Assistance", "Chapter-by-chapter guidance on structure, methodology and argument."],
+    ["📝", "Research Paper Writing", "Research papers built on sound sources and a clear structure, written to your target journal's requirements."],
+    ["📚", "Journal Publication Support", "Manuscript preparation, formatting and submission guidance for your target journals."],
+    ["🧾", "Synopsis Writing", "Concise synopses that frame your study for committee review."],
+    ["🔍", "Literature Review Writing", "Critical literature reviews that map the field and locate your research gap."],
+    ["📋", "Proposal Writing", "Research proposals with clear objectives, rationale and methodology."],
+    ["📊", "SPSS Data Analysis", "SPSS analysis with clean output and an interpretation you can defend."],
+    ["📈", "Statistical Analysis", "Statistical testing and modelling, explained in plain language."],
+    ["🛡️", "Plagiarism Checking & Removal", "Originality checks, with flagged passages carefully rewritten."],
+    ["✍️", "Assignment Assistance", "Researched, properly referenced assignments, delivered on time."],
+    ["🔬", "Case Study Assistance", "Case studies analysed through structured frameworks, ending in practical recommendations."],
+    ["🖥️", "PPT & Presentation Preparation", "Viva and defence presentations that set out your work clearly."],
+    ["📖", "Academic Editing & Proofreading", "Editing for clarity, grammar, flow and consistent academic style."]
   ];
 
   var grid = document.getElementById("serviceGrid");
@@ -47,13 +47,13 @@
   /* ---------- FAQ data ---------- */
   var faqs = [
     ["What services does Scholar Help 365 offer?", "We provide thesis and dissertation assistance, research paper writing, journal publication support, synopsis and proposal writing, literature reviews, SPSS and statistical analysis, plagiarism checking and removal, assignment and case study assistance, presentation preparation, and academic editing and proofreading."],
-    ["Who do you work with?", "Students, PhD scholars, researchers, and working professionals across a wide range of disciplines and academic levels — from undergraduate coursework to doctoral research."],
-    ["How do I get started?", "Just message us on WhatsApp with your topic, guidelines, deadline, and any files. We review the details and send a clear quotation. Once you confirm with the advance, we begin."],
+    ["Who do you work with?", "Students, PhD scholars, researchers and working professionals across a wide range of disciplines, from undergraduate coursework to doctoral research."],
+    ["How do I get started?", "Message us on WhatsApp with your topic, guidelines, deadline and any files. We review the details and send a quotation. Once you confirm with the advance, we begin."],
     ["How does payment work?", "Work begins only after a mandatory advance payment. The remaining balance is paid before final delivery, and complete final deliverables are released only after full payment."],
     ["Are advance payments refundable?", "Advance payments are non-refundable once work has started, because each engagement is customised and resources are committed immediately."],
-    ["Can I see progress before final delivery?", "Yes. We share drafts, previews, and progress updates during execution so you can give feedback and stay informed throughout."],
-    ["Do you offer revisions?", "Revisions are included within the originally agreed scope. Additional requirements beyond that scope may involve extra charges, discussed transparently in advance."],
-    ["Is my information kept confidential?", "Absolutely. Your files and personal details are handled securely, are never shared with third parties, and are never sold. Contact information is used only for service communication."],
+    ["Can I see progress before final delivery?", "Yes. We share drafts, previews and progress updates while the work is under way, so you can give feedback as it develops."],
+    ["Do you offer revisions?", "Revisions are included within the originally agreed scope. Requirements beyond that scope may involve extra charges, which we discuss with you in advance."],
+    ["Is my information kept confidential?", "Yes. Your files and personal details are handled securely, are never shared with third parties, and are never sold. Contact information is used only for service communication."],
     ["Do you guarantee grades or publication?", "No. We provide research support, editing, guidance, and analytical assistance. Grades, approvals, examination results, and publication outcomes depend on institutions and reviewers and cannot be guaranteed."],
     ["How are timelines decided?", "Project timelines begin after the advance payment and receipt of all required materials. Missing or delayed information can affect agreed timelines."],
     ["How will we communicate?", "Primarily through WhatsApp, with email as needed. We recommend documenting key requirements and approvals so everything stays clear for both sides."],
@@ -144,7 +144,7 @@
   var policies = {
     payment: {
       title: "Payment Policy",
-      intro: "Clear, fair terms so every engagement starts on a transparent footing.",
+      intro: "These terms apply to every project.",
       items: [
         "Work begins only after an advance payment is received.",
         "Advance payment is mandatory.",
@@ -157,7 +157,7 @@
     },
     refund: {
       title: "Refund Policy",
-      intro: "Because work is customised, refunds are handled carefully and case by case.",
+      intro: "Because each project is customised, refunds are limited and reviewed case by case.",
       items: [
         "Services are customised and refunds are generally unavailable once work has started.",
         "Cancellation requests before work begins may be reviewed individually.",
@@ -181,7 +181,7 @@
     },
     privacy: {
       title: "Privacy Policy",
-      intro: "Your privacy and your work are treated with strict care.",
+      intro: "How we handle your information and files.",
       items: [
         "Client information remains confidential.",
         "Files are not shared with third parties.",
@@ -192,7 +192,7 @@
     },
     disclaimer: {
       title: "Disclaimer",
-      intro: "Please read carefully to understand the scope of our services.",
+      intro: "What our services cover, and what they cannot guarantee.",
       items: [
         "Services are provided as academic consulting, research support, editing, guidance, and analytical assistance.",
         "Grades, approvals, publications, and outcomes cannot be guaranteed.",
